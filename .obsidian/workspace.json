@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "e2c13016e2f278db",
+    "type": "split",
+    "children": [
+      {
+        "id": "96526cb4fe3bce08",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f09dbd1cf4230798",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tema 1 - Introduccion a los Metodos Numericos/Tema 1 - Introduccion a los Metodos Numericos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tema 1 - Introduccion a los Metodos Numericos"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b7b5f7e5659246ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "be1b885d490486cd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f8562d9fe7ac86ec",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9597f10c9cce9e53",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "79b5bb1abfe5d93d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7e902978fb161b40",
+    "type": "split",
+    "children": [
+      {
+        "id": "c8e1ab0b728470d6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "98a3ac91da75221c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Tema 1 - Introduccion a los Metodos Numericos/Tema 1 - Introduccion a los Metodos Numericos.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "fb47a540c45b0d0a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Tema 1 - Introduccion a los Metodos Numericos/Tema 1 - Introduccion a los Metodos Numericos.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "0c5d559fc59b40ad",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "f874d23e3a15ef92",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "4ad819ef085faf71",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Tema 1 - Introduccion a los Metodos Numericos/Tema 1 - Introduccion a los Metodos Numericos.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "fit:Sync to GitHub": false
+    }
+  },
+  "active": "f09dbd1cf4230798",
+  "lastOpenFiles": [
+    "Tema 6 - Ecuaciones Diferenciales Ordinarias/Tema 6 - Ecuaciones Diferenciales Ordinarias.md",
+    "Tema 1 - Introduccion a los Metodos Numericos/Tema 1 - Introduccion a los Metodos Numericos.md",
+    "Tema 5 - Diferenciacion e Integracion Numerica/Tema 5 - Diferenciacion e Integracion Numerica.md",
+    "Tema 3 - Sistemas de Ecuaciones Lineales/Tema 3 - Sistemas de Ecuaciones Lineales.md",
+    "Tema 2 - Solucion de Ecuaciones No Lineales/Tema 2 - Solucion de Ecuaciones No Lineales.md",
+    "Indice_de_Temas.md",
+    "Tema 6 - Ecuaciones Diferenciales Ordinarias",
+    "Tema 5 - Diferenciacion e Integracion Numerica",
+    "Tema 4 - Aproximacion de Funciones/Tema 4 - Aproximacion de Funciones.md",
+    "Tema 4 - Aproximacion de Funciones",
+    "Tema 3 - Sistemas de Ecuaciones Lineales",
+    "Tema 2 - Solucion de Ecuaciones No Lineales",
+    "MDs/SILABO_CC2104_2026-2.md",
+    "Tema 1 - Introduccion a los Metodos Numericos",
+    "MDs/Análisis numérico -- Richard L_ Burden; Annette M_ Burden; Douglas J_ Faires -- 10, 2017 -- Cengage Learning Editores -- isbn13 9786075264110 -- 8b84557e0b5a5c8effd22ce47bc2737f -- Anna’s Archive.md",
+    "PDFs/SILABO_CC2104_2026-2.pdf",
+    "MDs/Numerical Methods Using Matlab -- Mathews, Fink -- 3, 1999 -- Prentice Hall -- 11104fc26c272e4777c4fe6b7c96dbc6 -- Anna’s Archive.md",
+    "MDs/Métodos Numéricos para Ingenieros -- Steven C_ Chapra; Raymond P_ Canale -- 7ª ed, México, D_F, 2015 -- McGraw-Hill Interamericana; McGraw-Hill -- isbn13 9781456246891 -- e023549a9fdd90a089e96f227b32a114 -- Anna’s Archive.md",
+    "Z ] T [ Z.md",
+    "Bienvenido.md",
+    "PDFs/Análisis numérico -- Richard L_ Burden; Annette M_ Burden; Douglas J_ Faires -- 10, 2017 -- Cengage Learning Editores -- isbn13 9786075264110 -- 8b84557e0b5a5c8effd22ce47bc2737f -- Anna’s Archive.pdf",
+    "MDs",
+    "PDFs/Numerical Methods Using Matlab -- Mathews, Fink -- 3, 1999 -- Prentice Hall -- 11104fc26c272e4777c4fe6b7c96dbc6 -- Anna’s Archive.pdf"
+  ]
+}
